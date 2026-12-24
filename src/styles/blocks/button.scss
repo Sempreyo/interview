@@ -1,0 +1,94 @@
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+	max-width: 214px;
+	width: 100%;
+	padding: 12px 15px;
+	box-sizing: border-box;
+	background-color: $color-button;
+	clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 0 100%);
+	color: $color-text;
+	font-family: $articleFont;
+	font-size: 18px;
+	line-height: 1.2;
+	font-weight: 500;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: 0.3s ease;
+
+	@include min(dxxl) {
+		gap: vw(15);
+		max-width: vw(214);
+		width: 100%;
+		padding: vw(12) vw(15);
+		clip-path: polygon(0 0, calc(100% - (15 / 1920) * 100vw) 0, 100% calc((15 / 1920) * 100vw), 100% 100%, 0 100%);
+		font-size: vw(18);
+	}
+
+	@include max(d) {
+		font-size: fluid(17, 18, 576, 1280);
+	}
+
+	@include max(ti) {
+		justify-content: space-between;
+		max-width: 288px;
+		padding: 11px 16px;
+		border-radius: 6px;
+		clip-path: unset;
+	}
+
+	@include max(t) {
+		font-size: 17px;
+	}
+
+	&:hover {
+		background-color: rgba($color-button, 0.7);
+	}
+
+	svg {
+		min-width: 17px;
+		max-width: 17px;
+		height: 12px;
+
+		@include min(dxxl) {
+			min-width: vw(17);
+			max-width: vw(17);
+			height: vw(12);
+		}
+	}
+
+	&--small {
+		gap: 10px;
+		max-width: 160px;
+		padding: 8px 12px;
+		clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+		font-size: 12px;
+
+		@include min(dxxl) {
+			gap: vw(10);
+			max-width: vw(160);
+			padding: vw(8) vw(12);
+			clip-path: polygon(0 0, calc(100% - (8 / 1920) * 100vw) 0, 100% calc((8 / 1920) * 100vw), 100% 100%, 0 100%);
+			font-size: vw(12);
+		}
+
+		@include max(ti) {
+			padding: 12px 14px;
+			clip-path: unset;
+			font-size: 14px;
+			font-weight: 600;
+		}
+
+		svg {
+			width: 12px;
+			height: 9px;
+
+			@include min(dxxl) {
+				width: vw(12);
+				height: vw(9);
+			}
+		}
+	}
+}

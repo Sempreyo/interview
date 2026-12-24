@@ -1,0 +1,13 @@
+.page--article {
+	background-color: $color-article-bg;
+	color: $color-article-text;
+	margin: 0;
+
+	.main {
+		background-color: $color-article-bg;
+	}
+
+	::selection {
+		background-color: rgba($color-accent-green, 0.25);
+	}
+}

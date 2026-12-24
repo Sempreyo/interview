@@ -1,0 +1,23 @@
+/* Libraries */
+@import "../../node_modules/swiper/swiper-bundle.css";
+
+/* Base */
+@import "base/var";
+@import "base/mixin";
+@import "base/fonts";
+@import "base/animation";
+
+/* Blocks */
+@import "blocks/header";
+@import "blocks/footer";
+@import "blocks/navigation";
+@import "blocks/logo-cnews";
+@import "blocks/article-hero";
+@import "blocks/quote";
+@import "blocks/qa";
+@import "blocks/carousel";
+@import "blocks/carousel-card";
+@import "blocks/interesting";
+
+/* Pages */
+@import "pages/index";

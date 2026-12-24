@@ -1,0 +1,88 @@
+.carousel {
+	overflow: hidden;
+	background: radial-gradient(46% 46% at 50% 0%, #00876f 0%, rgba(147, 101, 220, 0) 100%), linear-gradient(132deg, #00463b 26%, #00463b 124%);
+	border-radius: 8px;
+	padding: 30px 30px 56px;
+	color: $white;
+
+	@include min(dxxl) {
+		border-radius: vw(8);
+		padding: vw(30) vw(30) vw(56);
+	}
+
+	& + .qa__title {
+		margin-top: 60px;
+
+		@include min(dxxl) {
+			margin-top: vw(60);
+		}
+
+		@include max(tl) {
+			margin-top: 40px;
+		}
+	}
+
+	&__title {
+		font-family: $articleTitleFont;
+		font-size: 28px;
+		line-height: 1.3;
+		font-weight: 700;
+		text-align: center;
+
+		@include min(dxxl) {
+			font-size: vw(28);
+		}
+	}
+
+	&__swiper {
+		margin-top: 36px;
+		overflow: visible;
+
+		@include min(dxxl) {
+			margin-top: vw(36);
+		}
+
+		.swiper-wrapper {
+			align-items: stretch;
+		}
+
+		.swiper-slide {
+			height: auto;
+		}
+	}
+
+	&__scrollbar.swiper-scrollbar {
+		position: relative;
+		left: auto;
+		right: auto;
+		top: auto;
+		bottom: auto;
+		width: 100%;
+		max-width: 426px;
+		height: 10px;
+		margin: 36px auto 0;
+		border-radius: 5px;
+		background: #00876f;
+		z-index: auto;
+
+		@include min(dxxl) {
+			max-width: vw(426);
+			height: vw(10);
+			margin-top: vw(36);
+			border-radius: vw(5);
+		}
+	}
+
+	.swiper-scrollbar-drag {
+		top: -10px;
+		height: 30px;
+		border-radius: 12px;
+		background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.45) 100%);
+
+		@include min(dxxl) {
+			top: vw(-10);
+			height: vw(30);
+			border-radius: vw(12);
+		}
+	}
+}

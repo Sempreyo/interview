@@ -1,0 +1,38 @@
+/* Breakpoints */
+$media-list: (
+	'm': 0,
+	't': 575,
+	'ti': 767,
+	'tl': 991,
+	'tlx': 1023,
+	'd': 1279,
+	'dl': 1439,
+	'dxl': 1679,
+	'dxxl': 1920
+);
+
+/* Fonts */
+$articleFont: 'OpenSans', sans-serif;
+$articleTitleFont: 'Rubik', sans-serif;
+
+/* Colors */
+$black: #000000;
+$white: #ffffff;
+$color-background: #0d0e19;
+$color-text: #e8f1fb;
+$color-button: #6272ed;
+$color-accent-red: #f23450;
+$color-accent-blue: #4764ff;
+$color-title: #a6d2f7;
+$color-caption: #a8adb3;
+$color-tooltip-bg: #1d1f2f;
+$color-tooltip-border: #484b6b;
+
+/* Article theme (Kaspersky accent) */
+$color-accent-green: #00a88e;
+$color-accent-green-dark: #00705e;
+$color-accent-green-soft: #e6f6f3;
+$color-article-bg: #edeef0;
+$color-article-text: #1d1d1b;
+$color-article-caption: #565b5f;
+$color-article-line: #e3e5e7;
